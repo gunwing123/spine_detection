@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local datasets and labels
+완/
+*.csv
+
+# Model weights and generated artifacts
+outputs/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Legacy experiments not included in the YOLOv8 release
+medsam_spine_report.py
+scripts/compare_reports.py
+scripts/run_report_batch.py
